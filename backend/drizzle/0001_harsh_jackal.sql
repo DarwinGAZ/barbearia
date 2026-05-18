@@ -1,0 +1,1 @@
+ALTER TABLE "books" ADD COLUMN "deleted_at" timestamp DEFAULT now() NOT NULL;
